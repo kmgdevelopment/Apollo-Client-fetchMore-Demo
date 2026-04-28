@@ -1,5 +1,10 @@
-import '../global.css'
+import { ApolloProvider } from '@apollo/client/react';
+import queryClient from '../data/query-client';
 
-export default function MyApp({ Component, pageProps }) {
-  return <Component {...pageProps} />
+export default function App({ Component, pageProps }) {
+  return (
+    <ApolloProvider client={queryClient}>
+      <Component {...pageProps} />
+    </ApolloProvider>
+  )
 }

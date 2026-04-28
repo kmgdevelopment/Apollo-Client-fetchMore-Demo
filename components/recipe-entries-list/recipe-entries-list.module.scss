@@ -1,0 +1,9 @@
+.recipe-entries-list {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    li {
+        height: 50vh;
+        background-color: pink;
+    }
+}
